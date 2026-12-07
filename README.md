@@ -1,7 +1,6 @@
 # MiCheckHash
 
-> [!NOTE]
-> A partir da versão 10, o MiCheckHash é compatível com Linux Lubuntu, devendo funcionar na distro Ubuntu e distros baseados no Ubuntu. O software não possui mais suporte para Windows.
+[![License](https://img.shields.io/badge/license-PolyForm%20Strict%201.0.0-5351FB)](LICENSE.md)
 
 MiCheckHash é um software para verificar e gerar hash de arquivos, com suporte para MD5, SHA1, SHA256 e SHA512.
 
@@ -13,10 +12,13 @@ MiCheckHash é um software para verificar e gerar hash de arquivos, com suporte 
 
 ### Linux
 
-- Lubuntu 24.04 ou superior
-- Dependencias do Gambas3
+ - Ubuntu 26.04 or higher
+ - Graphics: GPU with OpenGL support (required for 3D acceleration)
+ 
+### Windows
 
-No Lubuntu 24.04 requer o gambas3-gb-gtk3-x11 para funcionar.
+- Windows 10 or higher
+- Graphics: GPU with OpenGL support (required for 3D acceleration)
 
 ## 👤 Autor
 
@@ -30,10 +32,23 @@ No Lubuntu 24.04 requer o gambas3-gb-gtk3-x11 para funcionar.
 
 ## License
 
-The MiCheckHash is provided under:
+Copyright (c) 2024-2026 Murilo Gomes <profmugomes.com.br>. All Rights Reserved.
 
-[SPDX-License-Identifier: GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-only.html)
+This project is licensed under the PolyForm Strict License 1.0.0.
 
-Beign under the terms of the GNU General Public License version 2 only.
+### Summary
 
-All contributions to the MiCheckHash are subject to this license.
+This software is available for noncommercial use only.
+
+You may:
+- ✔ Use the software for noncommercial purposes.
+- ✔ Inspect and study the source code.
+
+You may not:
+- ✖ Use the software for commercial purposes.
+- ✖ Modify the software.
+- ✖ Redistribute the software.
+
+See the full license terms at [LICENSE.md](LICENSE.md).
+
+This summary is provided for convenience only.
