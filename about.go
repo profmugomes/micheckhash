@@ -20,7 +20,7 @@ import (
 
 func showAbout() {
 	w := a.NewWindow("Sobre")
-	w.Resize(fyne.NewSize(617, 359))
+	w.Resize(fyne.NewSize(697, 359))
 	w.CenterOnScreen()
 	w.SetFixedSize(true)
 
