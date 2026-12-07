@@ -22,7 +22,7 @@ import (
 	c "profmugomes/micheckhash/controls"
 )
 
-const VERSION_APP string = "6.1.1"
+const VERSION_APP string = "11.0.0"
 var a fyne.App
 
 func main() {
